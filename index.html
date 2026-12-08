@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/Styles/main.css">
+    <title>CoinCompare</title>
+</head>
+<body>
+    <header class="site-header">
+  <div class="logo">
+    <img src="assets/Images/Logo.png" alt="CoinCompare logo" />
+    <span class="brand">CoinCompare</span>
+  </div>
+
+  <!-- botão hamburger -->
+    <button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+    </button>
+
+  <!-- nav -->
+  <nav id="primary-nav" class="primary-nav" role="navigation">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#Comparar">Comparar</a></li>
+      <li><a href="#Historico">Histórico</a></li>
+      <li><a href="#Sobre">Sobre</a></li>
+    </ul>
+  </nav>
+
+  <!-- ações (tema claro/escuro) -->
+  <div class="header-actions">
+    <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Alternar tema">🌙</button>
+  </div>
+</header>
+    <main>
+     <section id="Comparar">
+  <div id="Textos">
+    <h1>Compare criptomoedas e ações em <span>tempo real</span></h1>
+    <h3>Análise completa de ativos financeiros com gráficos interativos e dados em tempo real</h3>
+  </div>
+
+  <div id="Compardador_busca">
+    <input type="text" id="asset1" list="coins1" placeholder="Primeiro ativo" />
+    <datalist id="coins1"></datalist>
+
+    <input type="text" id="asset2" list="coins2" placeholder="Segundo ativo" />
+    <datalist id="coins2"></datalist>
+  </div>
+
+  <div id="Button_Compare">
+    <button id="compareButton">
+      <img src="assets/Images/bar-graphic.png" alt="ilustração"> Comparar Agora
+    </button>
+  </div>
+
+  <section id="Card_Compare">
+    <h1>Comparação de Ativos</h1>
+    <!-- o JS cria o container de cards aqui dentro -->
+  </section>
+</section>
+
+<section id="Grafico">
+  <div class="chart-card">
+    <div class="chart-header">
+      <h1>Gráfico Comparativo</h1>
+
+      <!-- controles de range -->
+      <div class="chart-controls" role="tablist" aria-label="Intervalo do gráfico">
+        <button class="range-btn" data-days="1">1D</button>
+        <button class="range-btn" data-days="7">7D</button>
+        <button class="range-btn active" data-days="30">1M</button>
+        <button class="range-btn" data-days="365">1Y</button>
+      </div>
+    </div>
+
+    <canvas id="comparisonChart" height="140"></canvas>
+  </div>
+</section>
+        <Section id="Status">
+            <div><h1>Estatísticas do Mercado</h1></div>
+            <div id="Card_status"></div>
+        </Section>
+        <section id="Historico"> 
+          <h2 class="section-title">Histórico e Favoritos</h2>
+          <div id="Table_Historic"></div>
+        </section>
+
+        <section id="Links">
+          <div class="footer-col brand">
+              <div class="logo-box">
+                   <img src="/assets/Images/logo.png" alt="CoinCompare Logo">
+              </div>
+         <div class="brand-text">
+            <h1>CoinCompare</h1>
+            <p>Plataforma completa para comparação de ativos financeiros em tempo real.</p>
+        </div>
+      </div>
+
+            <div class="footer-col">
+              <h1>Links Úteis</h1>
+              <a href="#">API Documentation</a>
+              <a href="#">Termos de Uso</a>
+              <a href="#">Privacidade</a>
+            </div>
+
+            <div class="footer-col">
+              <h1>Dados</h1>
+              <a href="#">Powered by CoinGecko API</a>
+            </div>
+
+            <div class="footer-col">
+              <h1>Redes Sociais</h1>
+              <div class="social-links">
+                <a href="#"><img src="/assets/Images/twitter.png" alt="Twitter"></a>
+                <a href="#"><img src="/assets/Images/linkedin.png" alt="LinkedIn"></a>
+                <a href="#"><img src="/assets/Images/github.png" alt="GitHub"></a>
+              </div>
+            </div>
+          </section>
+
+          <footer>
+            <div id="Finish">
+              <sub>© 2025 CoinCompare. Todos os direitos reservados.</sub>
+            </div>
+          </footer>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3"></script>
+    <script type="module" src="src/Scripts/main.js"></script>
+</body>
+</html>
